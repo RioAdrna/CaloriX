@@ -18,7 +18,7 @@ export default function HomeScreen() {
             <ThemedView style={styles.avatarBorder}>
            <ThemedView style={styles.avatarPlaceholder}>
   <Image
-    source={require('@/assets/images/Logo-CaloriX.png')} // Ganti dengan path foto Anda
+    source={require('@/assets/images/Logo-CaloriX.png')} 
     style={styles.avatarImage}
     contentFit="cover"
   />
